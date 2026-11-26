@@ -15,14 +15,6 @@ foundation_members: &foundation_members
       ja: 理事、業務執行役員
       en: Director, Executive Officer
     email: ogwata@vivliostyle.org
-  florian:
-    name:
-      ja: リボアル・フロリアン
-      en: Florian Rivoal
-    role:
-      ja: 理事、W3C CSS WG Invited Expert
-      en: Director, W3C CSS WG Invited Expert
-    email: vivliostyle@florian.rivoal.net
   johannes:
     name:
       ja: ヨハネス・ウィルム
