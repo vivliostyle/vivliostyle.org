@@ -82,6 +82,9 @@ link_name:
   - &link_name_print_yoko
     ja: 印刷用（横組）
     en: for printing (horizontal text)
+  - &link_name_publication_json
+    ja: publication.json
+    en: publication.json
   - &link_name_source
     ja: ソース
     en: source
@@ -401,6 +404,181 @@ categories:
             url: https://vivliostyle.github.io/vivliostyle_doc/ja/vivliostyle-user-group-vol6/content/index.html
           - name: *link_name_source
             url: https://github.com/vivliostyle/vivliostyle_doc/tree/gh-pages/ja/vivliostyle-user-group-vol6/
+  - name:
+      ja: Vivliostyle Themes Gallery
+      en: Vivliostyle Themes Gallery
+    description:
+      ja: "[Vivliostyle Themes](https://github.com/vivliostyle/themes) の公式テーマのサンプルです。各テーマのサンプル原稿（Markdown）を Vivliostyle CLI で Web 出版物（publication.json）として出力したものを、全ページ Vivliostyle Viewer で閲覧できます。テーマの一覧は [Vivliostyle Themes Gallery](https://github.com/vivliostyle/themes/blob/main/docs/ja/gallery.md) を参照してください。"
+      en: "Samples of the official themes of [Vivliostyle Themes](https://github.com/vivliostyle/themes). The sample manuscripts (Markdown) of each theme are built as Web Publications (publication.json) with Vivliostyle CLI, so that all their pages can be read in Vivliostyle Viewer. See the [Vivliostyle Themes Gallery](https://github.com/vivliostyle/themes/blob/main/docs/gallery.md) for the list of themes."
+    samples:
+      - name:
+          ja: "@vivliostyle/theme-bunko"
+          en: "@vivliostyle/theme-bunko"
+        img: assets/samples/themes/theme-bunko.webp
+        urls:
+          - name: *link_name_default
+            url: https://vivliostyle.org/viewer/#src=https://vivliostyle.github.io/vivliostyle_doc/samples/themes/theme-bunko/publication.json&bookMode=true
+          - name: *link_name_publication_json
+            url: https://vivliostyle.github.io/vivliostyle_doc/samples/themes/theme-bunko/publication.json
+          - name: *link_name_source
+            url: https://github.com/vivliostyle/themes/tree/main/packages/%40vivliostyle/theme-bunko
+        comment:
+          ja: "文庫用のテーマ"
+          en: "Theme for Japanese bunko paperbacks"
+      - name:
+          ja: "@vivliostyle/theme-slide"
+          en: "@vivliostyle/theme-slide"
+        img: assets/samples/themes/theme-slide.webp
+        urls:
+          - name: *link_name_default
+            url: https://vivliostyle.org/viewer/#src=https://vivliostyle.github.io/vivliostyle_doc/samples/themes/theme-slide/publication.json&bookMode=true
+          - name: *link_name_publication_json
+            url: https://vivliostyle.github.io/vivliostyle_doc/samples/themes/theme-slide/publication.json
+          - name: *link_name_source
+            url: https://github.com/vivliostyle/themes/tree/main/packages/%40vivliostyle/theme-slide
+        comment:
+          ja: "スライド用のテーマ"
+          en: "Slide theme"
+      - name:
+          ja: "@vivliostyle/theme-techbook"
+          en: "@vivliostyle/theme-techbook"
+        img: assets/samples/themes/theme-techbook.webp
+        urls:
+          - name: *link_name_default
+            url: https://vivliostyle.org/viewer/#src=https://vivliostyle.github.io/vivliostyle_doc/samples/themes/theme-techbook/publication.json&bookMode=true
+          - name: *link_name_publication_json
+            url: https://vivliostyle.github.io/vivliostyle_doc/samples/themes/theme-techbook/publication.json
+          - name: *link_name_source
+            url: https://github.com/vivliostyle/themes/tree/main/packages/%40vivliostyle/theme-techbook
+        comment:
+          ja: "技術同人誌用のテーマ"
+          en: "Theme for Japanese technical doujinshi (self-published tech books)"
+      - name:
+          ja: "@vivliostyle/theme-academic"
+          en: "@vivliostyle/theme-academic"
+        img: assets/samples/themes/theme-academic.webp
+        urls:
+          - name: *link_name_default
+            url: https://vivliostyle.org/viewer/#src=https://vivliostyle.github.io/vivliostyle_doc/samples/themes/theme-academic/publication.json&bookMode=true
+          - name: *link_name_publication_json
+            url: https://vivliostyle.github.io/vivliostyle_doc/samples/themes/theme-academic/publication.json
+          - name: *link_name_source
+            url: https://github.com/vivliostyle/themes/tree/main/packages/%40vivliostyle/theme-academic
+        comment:
+          ja: "学術論文やレポート用のテーマ"
+          en: "Theme for academic papers and reports"
+      - name:
+          ja: "@vivliostyle/theme-gutenberg (alice.css)"
+          en: "@vivliostyle/theme-gutenberg (alice.css)"
+        img: assets/samples/themes/theme-gutenberg-alice.webp
+        urls:
+          - name: *link_name_default
+            url: https://vivliostyle.org/viewer/#src=https://vivliostyle.github.io/vivliostyle_doc/samples/themes/theme-gutenberg/alice/publication.json&bookMode=true
+          - name: *link_name_publication_json
+            url: https://vivliostyle.github.io/vivliostyle_doc/samples/themes/theme-gutenberg/alice/publication.json
+          - name: *link_name_source
+            url: https://github.com/vivliostyle/themes/tree/main/packages/%40vivliostyle/theme-gutenberg
+        comment:
+          ja: "欧文書籍用のテーマ"
+          en: "Book theme for latin font"
+      - name:
+          ja: "@vivliostyle/theme-gutenberg (fang.css)"
+          en: "@vivliostyle/theme-gutenberg (fang.css)"
+        img: assets/samples/themes/theme-gutenberg-fang.webp
+        urls:
+          - name: *link_name_default
+            url: https://vivliostyle.org/viewer/#src=https://vivliostyle.github.io/vivliostyle_doc/samples/themes/theme-gutenberg/fang/publication.json&bookMode=true
+          - name: *link_name_publication_json
+            url: https://vivliostyle.github.io/vivliostyle_doc/samples/themes/theme-gutenberg/fang/publication.json
+          - name: *link_name_source
+            url: https://github.com/vivliostyle/themes/tree/main/packages/%40vivliostyle/theme-gutenberg
+        comment:
+          ja: "欧文書籍用のテーマ"
+          en: "Book theme for latin font"
+      - name:
+          ja: "@vivliostyle/theme-gutenberg (sherlock.css)"
+          en: "@vivliostyle/theme-gutenberg (sherlock.css)"
+        img: assets/samples/themes/theme-gutenberg-sherlock.webp
+        urls:
+          - name: *link_name_default
+            url: https://vivliostyle.org/viewer/#src=https://vivliostyle.github.io/vivliostyle_doc/samples/themes/theme-gutenberg/sherlock/publication.json&bookMode=true
+          - name: *link_name_publication_json
+            url: https://vivliostyle.github.io/vivliostyle_doc/samples/themes/theme-gutenberg/sherlock/publication.json
+          - name: *link_name_source
+            url: https://github.com/vivliostyle/themes/tree/main/packages/%40vivliostyle/theme-gutenberg
+        comment:
+          ja: "欧文書籍用のテーマ"
+          en: "Book theme for latin font"
+      - name:
+          ja: "@vivliostyle/theme-epub3j (Japanese)"
+          en: "@vivliostyle/theme-epub3j (Japanese)"
+        img: assets/samples/themes/theme-epub3j.webp
+        urls:
+          - name: *link_name_default
+            url: https://vivliostyle.org/viewer/#src=https://vivliostyle.github.io/vivliostyle_doc/samples/themes/theme-epub3j/publication.json&bookMode=true
+          - name: *link_name_publication_json
+            url: https://vivliostyle.github.io/vivliostyle_doc/samples/themes/theme-epub3j/publication.json
+          - name: *link_name_source
+            url: https://github.com/vivliostyle/themes/tree/main/packages/%40vivliostyle/theme-epub3j
+        comment:
+          ja: "日本語EPUB用テーマ（電書協EPUB3制作ガイド準拠）"
+          en: "Theme for Japanese EPUB 3 publications, following the EBPAJ EPUB 3 File Creation Guide"
+      - name:
+          ja: "@vivliostyle/theme-centered-heading-line-graph"
+          en: "@vivliostyle/theme-centered-heading-line-graph"
+        img: assets/samples/themes/theme-centered-heading-line-graph.webp
+        urls:
+          - name: *link_name_default
+            url: https://vivliostyle.org/viewer/#src=https://vivliostyle.github.io/vivliostyle_doc/samples/themes/theme-centered-heading-line-graph/publication.json&bookMode=true
+          - name: *link_name_publication_json
+            url: https://vivliostyle.github.io/vivliostyle_doc/samples/themes/theme-centered-heading-line-graph/publication.json
+          - name: *link_name_source
+            url: https://github.com/vivliostyle/themes/tree/main/packages/%40vivliostyle/theme-centered-heading-line-graph
+        comment:
+          ja: "A4判縦2段組の英文教科書テーマ。センタリング番号付き見出しと表・折れ線グラフを多用する"
+          en: "Two-column theme for English textbooks, with centered numbered headings and many tables and line graphs"
+      - name:
+          ja: "@vivliostyle/theme-mono-hanging-number-sidenote"
+          en: "@vivliostyle/theme-mono-hanging-number-sidenote"
+        img: assets/samples/themes/theme-mono-hanging-number-sidenote.webp
+        urls:
+          - name: *link_name_default
+            url: https://vivliostyle.org/viewer/#src=https://vivliostyle.github.io/vivliostyle_doc/samples/themes/theme-mono-hanging-number-sidenote/publication.json&bookMode=true
+          - name: *link_name_publication_json
+            url: https://vivliostyle.github.io/vivliostyle_doc/samples/themes/theme-mono-hanging-number-sidenote/publication.json
+          - name: *link_name_source
+            url: https://github.com/vivliostyle/themes/tree/main/packages/%40vivliostyle/theme-mono-hanging-number-sidenote
+        comment:
+          ja: "1段組・全面モノスペースの英語大学教科書テーマ。ハンギング節番号と版面外側へ流す番号付き傍注が特徴"
+          en: "Single-column theme for English university textbooks, set entirely in monospace with hanging section numbers and numbered sidenotes in the outer margin"
+      - name:
+          ja: "@vivliostyle/theme-vertical-numbered-heading-graph"
+          en: "@vivliostyle/theme-vertical-numbered-heading-graph"
+        img: assets/samples/themes/theme-vertical-numbered-heading-graph.webp
+        urls:
+          - name: *link_name_default
+            url: https://vivliostyle.org/viewer/#src=https://vivliostyle.github.io/vivliostyle_doc/samples/themes/theme-vertical-numbered-heading-graph/publication.json&bookMode=true
+          - name: *link_name_publication_json
+            url: https://vivliostyle.github.io/vivliostyle_doc/samples/themes/theme-vertical-numbered-heading-graph/publication.json
+          - name: *link_name_source
+            url: https://github.com/vivliostyle/themes/tree/main/packages/%40vivliostyle/theme-vertical-numbered-heading-graph
+        comment:
+          ja: "縦組み1段の学術教養書テーマ。番号付き節見出しと版面下部の横組みグラフを組む"
+          en: "Single-column vertical theme for academic nonfiction, with numbered section headings and horizontal graphs at the bottom of the page"
+      - name:
+          ja: "@vivliostyle/theme-wide-margin-speaker-indent"
+          en: "@vivliostyle/theme-wide-margin-speaker-indent"
+        img: assets/samples/themes/theme-wide-margin-speaker-indent.webp
+        urls:
+          - name: *link_name_default
+            url: https://vivliostyle.org/viewer/#src=https://vivliostyle.github.io/vivliostyle_doc/samples/themes/theme-wide-margin-speaker-indent/publication.json&bookMode=true
+          - name: *link_name_publication_json
+            url: https://vivliostyle.github.io/vivliostyle_doc/samples/themes/theme-wide-margin-speaker-indent/publication.json
+          - name: *link_name_source
+            url: https://github.com/vivliostyle/themes/tree/main/packages/%40vivliostyle/theme-wide-margin-speaker-indent
+        comment:
+          ja: "広めの余白を取った1段組の技術同人誌テーマ。対談形式のページを話者名のぶら下げインデントで組む"
+          en: "Single-column theme with wide margins for technical doujinshi, setting interview pages with hanging indents under speaker names"
   - name:
       ja: その他
       en: Others
