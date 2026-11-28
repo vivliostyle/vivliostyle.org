@@ -119,10 +119,10 @@ link_name:
 
 categories:
   - name:
-      ja: Vivliostyle Themes Gallery
+      ja: Vivliostyle Themes ギャラリー
       en: Vivliostyle Themes Gallery
     description:
-      ja: "[Vivliostyle Themes](https://github.com/vivliostyle/themes) の公式テーマのサンプルです。各テーマのサンプル原稿（Markdown）を Vivliostyle CLI で Web 出版物（publication.json）として出力したものを、全ページ Vivliostyle Viewer で閲覧できます。テーマの一覧は [Vivliostyle Themes Gallery](https://github.com/vivliostyle/themes/blob/main/docs/ja/gallery.md) を参照してください。"
+      ja: "[Vivliostyle Themes](https://github.com/vivliostyle/themes) の公式テーマのサンプルです。各テーマのサンプル原稿（Markdown）を Vivliostyle CLI で Web 出版物（publication.json）として出力したものを、全ページ Vivliostyle Viewer で閲覧できます。テーマの一覧は [Vivliostyle Themes ギャラリー](https://github.com/vivliostyle/themes/blob/main/docs/ja/gallery.md) を参照してください。"
       en: "Samples of the official themes of [Vivliostyle Themes](https://github.com/vivliostyle/themes). The sample manuscripts (Markdown) of each theme are built as Web Publications (publication.json) with Vivliostyle CLI, so that all their pages can be read in Vivliostyle Viewer. See the [Vivliostyle Themes Gallery](https://github.com/vivliostyle/themes/blob/main/docs/gallery.md) for the list of themes."
     samples:
       - name:
