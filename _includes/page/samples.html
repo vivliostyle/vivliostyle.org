@@ -7,6 +7,10 @@
     <div class="container">
       <h2>{{ category.name[lang.code] }}</h2>
 
+      {% if category.description[lang.code] %}
+        {{ category.description[lang.code] | markdownify }}
+      {% endif %}
+
       {% if category.samples[0].img %}
         <ol class="list--medium--column">
           {% for sample in category.samples %}
