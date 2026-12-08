@@ -40,7 +40,6 @@
           users:
             - name: 74th
             - name: NoBooking
-            - name: vvakame
             - name: u1f992
             - name: yamahige
         - badge: ⭐️
@@ -62,6 +61,7 @@
             - name: skoji
             - name: sarashino
             - name: y-mikou
+            - name: vvakame
         - badge: ⭐️
           users:
             - name: monaka
